@@ -1,6 +1,7 @@
 # 秋山 竣 (Shun Akiyama)
 岡山大学工学部 2年。DS部 技術部長。
 組込み・低レイヤに興味があり、Raspberry PiやArduinoでものを作るのが好きです。
+ポートフォリオ：https://shun523.github.io/
 
 ## Skills
 - C++ (競技プログラミング中心, AtCoder Algo 緑) / C (授業レベル)
